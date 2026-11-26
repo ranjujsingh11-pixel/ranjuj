@@ -1,6 +1,6 @@
 // 1. SUPABASE CONFIGURATION (Replace these two with your actual Supabase keys)
-const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';
-const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL = 'https://dqmaoyhdcjjckrkuklrq.supabase.co/rest/v1/';
+const SUPABASE_ANON_KEY = 'sb_publishable_VdQFqQE65Jfsk8lyi1MeBw_pnaX4aio';
 
 // Initialize Supabase
 const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
