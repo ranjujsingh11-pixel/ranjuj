@@ -1,5 +1,5 @@
 // 1. SUPABASE CONFIGURATION (Replace these two with your actual Supabase keys)
-const SUPABASE_URL = 'https://dqmaoyhdcjjckrkuklrq.supabase.co/rest/v1/';
+const SUPABASE_URL = 'https://dqmaoyhdcjjckrkuklrq.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_VdQFqQE65Jfsk8lyi1MeBw_pnaX4aio';
 
 // Initialize Supabase
